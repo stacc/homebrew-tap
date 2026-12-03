@@ -5,21 +5,21 @@
 class BloccStudio < Formula
   desc "CLI to use interact with the blocc ecosystem, blocc-studio build."
   homepage "https://github.com/stacc/blocc-cli-releases"
-  version "1.11.0-studio.6"
+  version "1.12.0-studio.1"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/stacc/blocc-cli-releases/releases/download/studio-cli-v1.11.0-studio.6/blocc-studio_1.11.0-studio.6_darwin_amd64.tar.gz"
-      sha256 "8ad86270052c138ca426587a4a2be2f417752f9cb4caf57ede198e8d1592ea6f"
+      url "https://github.com/stacc/blocc-cli-releases/releases/download/studio-cli-v1.12.0-studio.1/blocc-studio_1.12.0-studio.1_darwin_amd64.tar.gz"
+      sha256 "5d3369d041901b7d5baaa1c7001b7dbded4c024c8ddd8300d0b4b5b25be166a8"
 
       def install
         bin.install "blocc-studio"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/stacc/blocc-cli-releases/releases/download/studio-cli-v1.11.0-studio.6/blocc-studio_1.11.0-studio.6_darwin_arm64.tar.gz"
-      sha256 "6fe9171d851146bba6ae7fa17ccd7e11c90e1cbdaff9bd5addbaa75b210004ef"
+      url "https://github.com/stacc/blocc-cli-releases/releases/download/studio-cli-v1.12.0-studio.1/blocc-studio_1.12.0-studio.1_darwin_arm64.tar.gz"
+      sha256 "4493d2ef649bd1653ad4a0c87f6dfb6a38d35026b22933e0ca0a75255415b371"
 
       def install
         bin.install "blocc-studio"
@@ -29,15 +29,15 @@ class BloccStudio < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/stacc/blocc-cli-releases/releases/download/studio-cli-v1.11.0-studio.6/blocc-studio_1.11.0-studio.6_linux_amd64.tar.gz"
-      sha256 "75bc93a8834c2b1311c50705cf9fa7fbd7721b51f3de368d06c0b6aa9b582aad"
+      url "https://github.com/stacc/blocc-cli-releases/releases/download/studio-cli-v1.12.0-studio.1/blocc-studio_1.12.0-studio.1_linux_amd64.tar.gz"
+      sha256 "1a33d137e2845348869be1fc52656adb412eea41496e0c8da67842a48e7b144f"
       def install
         bin.install "blocc-studio"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/stacc/blocc-cli-releases/releases/download/studio-cli-v1.11.0-studio.6/blocc-studio_1.11.0-studio.6_linux_arm64.tar.gz"
-      sha256 "78777619a07ca4bcced56e88935153c8934212e485f5719352dd31ca8e386966"
+      url "https://github.com/stacc/blocc-cli-releases/releases/download/studio-cli-v1.12.0-studio.1/blocc-studio_1.12.0-studio.1_linux_arm64.tar.gz"
+      sha256 "a6b717b3073c29af081a6848221cd7eaa18c02b2323528d50e3c0da307374726"
       def install
         bin.install "blocc-studio"
       end
