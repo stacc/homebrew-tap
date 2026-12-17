@@ -5,21 +5,21 @@
 class BloccBeta < Formula
   desc "CLI to use interact with the blocc ecosystem."
   homepage "https://github.com/stacc/blocc-cli-releases"
-  version "1.13.0-beta.15"
+  version "1.13.0-beta.23"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/stacc/blocc-cli-releases/releases/download/beta-cli-v1.13.0-beta.15/blocc-beta_1.13.0-beta.15_darwin_amd64.tar.gz"
-      sha256 "1956c7208e638c763b37f61f2ceacbf64bfc1d4c3a2d79f993ef58fca7025d5f"
+      url "https://github.com/stacc/blocc-cli-releases/releases/download/beta-cli-v1.13.0-beta.23/blocc-beta_1.13.0-beta.23_darwin_amd64.tar.gz"
+      sha256 "30d3defd406edc52efef98c053304b713a14b5d155bd0fa98e9c79ebe1c3bca5"
 
       define_method(:install) do
         bin.install "blocc-beta"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/stacc/blocc-cli-releases/releases/download/beta-cli-v1.13.0-beta.15/blocc-beta_1.13.0-beta.15_darwin_arm64.tar.gz"
-      sha256 "cb48ffeda1d07432bb012a15b14a9d556927e796a3a4047052a502361ace3b99"
+      url "https://github.com/stacc/blocc-cli-releases/releases/download/beta-cli-v1.13.0-beta.23/blocc-beta_1.13.0-beta.23_darwin_arm64.tar.gz"
+      sha256 "35069cb5f8584897f4c75d048c5aae8d5f989085f593ba678681f36242a8ecf0"
 
       define_method(:install) do
         bin.install "blocc-beta"
@@ -29,15 +29,15 @@ class BloccBeta < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/stacc/blocc-cli-releases/releases/download/beta-cli-v1.13.0-beta.15/blocc-beta_1.13.0-beta.15_linux_amd64.tar.gz"
-      sha256 "cd8bfe744232997fdd2baabd1ae85e9398c5ca38a9cfdeadca752715dce63865"
+      url "https://github.com/stacc/blocc-cli-releases/releases/download/beta-cli-v1.13.0-beta.23/blocc-beta_1.13.0-beta.23_linux_amd64.tar.gz"
+      sha256 "ae9f040126f8b256a5165fd276fa613016a9e0dae4493a59fccfd903f71eeb6c"
       define_method(:install) do
         bin.install "blocc-beta"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/stacc/blocc-cli-releases/releases/download/beta-cli-v1.13.0-beta.15/blocc-beta_1.13.0-beta.15_linux_arm64.tar.gz"
-      sha256 "44c7de4e4a33f8ccf93f415edd53c2d7edb933eff183f0cf6d4469c0208c95e8"
+      url "https://github.com/stacc/blocc-cli-releases/releases/download/beta-cli-v1.13.0-beta.23/blocc-beta_1.13.0-beta.23_linux_arm64.tar.gz"
+      sha256 "4f64fbd760ae7fe3c3ce54558d2e8c97d397805575e1bd56ffd6a5688fc7621f"
       define_method(:install) do
         bin.install "blocc-beta"
       end
