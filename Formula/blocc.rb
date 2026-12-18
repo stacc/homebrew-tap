@@ -5,21 +5,21 @@
 class Blocc < Formula
   desc "CLI to use interact with the blocc ecosystem."
   homepage "https://github.com/stacc/blocc-cli-releases"
-  version "1.12.0"
+  version "1.12.1"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/stacc/blocc-cli-releases/releases/download/cli-v1.12.0/blocc_1.12.0_darwin_amd64.tar.gz"
-      sha256 "2e25c610274c300aae6c98cee6aa4235d7d1a1514fdfe89db5c73b2280edfd13"
+      url "https://github.com/stacc/blocc-cli-releases/releases/download/cli-v1.12.1/blocc_1.12.1_darwin_amd64.tar.gz"
+      sha256 "569e9df126927c31e2c5dd643bd49932cd8b2dcf54c9a2db48d67c995c9bb6b2"
 
       define_method(:install) do
         bin.install "blocc"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/stacc/blocc-cli-releases/releases/download/cli-v1.12.0/blocc_1.12.0_darwin_arm64.tar.gz"
-      sha256 "d1c400a2f59c681953207fb9c978bf6c6a9579f1e1b296d5f2e6b80f3c1ff70c"
+      url "https://github.com/stacc/blocc-cli-releases/releases/download/cli-v1.12.1/blocc_1.12.1_darwin_arm64.tar.gz"
+      sha256 "08ff49e158600f573553e2b7089f3aaf05033f3875129d658bb63b8508cf323c"
 
       define_method(:install) do
         bin.install "blocc"
@@ -29,15 +29,15 @@ class Blocc < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/stacc/blocc-cli-releases/releases/download/cli-v1.12.0/blocc_1.12.0_linux_amd64.tar.gz"
-      sha256 "574468d038306373d98dbe34acc9ec3c6fda519ba1d2a89c9ac8cc70c01b5d08"
+      url "https://github.com/stacc/blocc-cli-releases/releases/download/cli-v1.12.1/blocc_1.12.1_linux_amd64.tar.gz"
+      sha256 "7466d5e6d9fb097d154252f5ea0f2bb2fe5744611114446fe1810f4a5f3bce27"
       define_method(:install) do
         bin.install "blocc"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/stacc/blocc-cli-releases/releases/download/cli-v1.12.0/blocc_1.12.0_linux_arm64.tar.gz"
-      sha256 "926c75422c52d8d9e8005e8b3dd59de53245c938dc504b1d8c7b69e0f524aab0"
+      url "https://github.com/stacc/blocc-cli-releases/releases/download/cli-v1.12.1/blocc_1.12.1_linux_arm64.tar.gz"
+      sha256 "61ae179cfe7ffa97baf227a7c91fefd5ce90bf538fe6773a9d96dc1a18aec539"
       define_method(:install) do
         bin.install "blocc"
       end
